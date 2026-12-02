@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/resources/db/migration/V1__init.sql" value="8967b056-7fb5-4dad-bdb9-416e7168ef22" />
+  </component>
+</project>
